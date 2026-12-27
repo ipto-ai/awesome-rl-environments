@@ -9,4 +9,4 @@
 - Published 20 resources across 5 sections: Environment interfaces; Task runners and graders; Workplace and browser tasks; Desktop and mobile interaction; Physical and social simulation.
 - Added a starting example, selection criteria and a process for reporting corrections.
 
-Dipankar Sarkar — project direction. AI-assisted research and editing.
+[Dipankar Sarkar](https://github.com/dipankar) — project direction. AI-assisted research and editing.

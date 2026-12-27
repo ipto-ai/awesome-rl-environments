@@ -57,6 +57,6 @@ Can an agent learn to check a receipt before approving payment? Start with a sma
 
 ## About
 
-Maintained by Dipankar Sarkar and [IPTO](https://github.com/ipto-ai) contributors. IPTO builds [RL-studio](https://github.com/ipto-ai/RL-studio) and has an interest in this field. Selection and descriptions were prepared with AI assistance. Linked projects and datasets have their own terms. Inclusion does not establish permission to train on a dataset.
+Maintained by [Dipankar Sarkar](https://github.com/dipankar) and [IPTO](https://github.com/ipto-ai) contributors. IPTO builds [RL-studio](https://github.com/ipto-ai/RL-studio) and has an interest in this field. Selection and descriptions were prepared with AI assistance. Linked projects and datasets have their own terms. Inclusion does not establish permission to train on a dataset.
 
 [Suggest a resource](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Release plan](RELEASES.md) · [CC0](LICENSE)
