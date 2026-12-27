@@ -49,6 +49,8 @@ Can an agent learn to check a receipt before approving payment? Start with a sma
 - [DeepMind Control](https://github.com/google-deepmind/dm_control) - Vary physical control tasks while keeping a common simulation stack.
 - [Melting Pot](https://github.com/google-deepmind/meltingpot) - Change the other players to test whether cooperation survives unfamiliar partners.
 
+**Try an environment design exercise.** Run the [one-step finance task in RL-studio](https://github.com/ipto-ai/RL-studio#reproduce-the-book-experiment) from [The Data Merchants, Chapter 9](https://github.com/ipto-ai/the-data-merchants#try-chapter-9-with-the-tools). Now hide the receipt. Which environment above could let an agent request it, wait for a reply and check the ledger after payment?
+
 ## Related lists
 
 [Human Feedback](https://github.com/ipto-ai/awesome-human-feedback#readme) · [Agent Evaluation](https://github.com/ipto-ai/awesome-agent-evaluation#readme) · [AI Data Provenance](https://github.com/ipto-ai/awesome-ai-data-provenance#readme)
